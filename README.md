@@ -1,5 +1,5 @@
 <h1 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=800&color=38BDF8&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Winston+%F0%9F%91%8B;Builder+%7C+Data+Science+%7C+Web3;Turning+Singapore+problems+into+code" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=800&color=38BDF8&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Winston+%F0%9F%91%8B;Builder+%7C+Data+Science+%7C+Web3;Innovating+Stuff+that+HELPS" alt="Typing SVG" />
 </h1>
 
 <p align="center">
@@ -17,9 +17,9 @@
 ```yaml
 name:        Winston Tai
 location:    Singapore 🇸🇬
-interests:   [data science, machine learning, web3, civic tech]
+interests:   [data science, machine learning, web3, AI, tech]
 currently:   building tools that solve real Singapore problems
-philosophy:  "ship small things that actually help people"
+philosophy:  "Just trying my best"
 fun_fact:    I was paid to play games before
 ```
 
