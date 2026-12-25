@@ -3,8 +3,8 @@
 </h1>
 
 <p align="center">
-  <a href="https://github.com/winstontai">
-    <img src="https://komarev.com/ghpvc/?username=winstontai&label=Profile%20views&color=38bdf8&style=flat" alt="profile views" />
+  <a href="https://github.com/winstontys">
+    <img src="https://komarev.com/ghpvc/?username=winstontys&label=Profile%20views&color=38bdf8&style=flat" alt="profile views" />
   </a>
   <img src="https://img.shields.io/badge/Based%20in-Singapore%20🇸🇬-red?style=flat&labelColor=1f2937" alt="Singapore" />
   <img src="https://img.shields.io/badge/Focus-Data%20Science%20%E2%80%A2%20Web3-8b5cf6?style=flat&labelColor=1f2937" alt="Focus" />
@@ -62,7 +62,7 @@ fun_fact:    I was paid to play games before
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🅿️ <a href="https://github.com/winstontai/sgcarpark">ParkSmart SG</a></h3>
+      <h3>🅿️ <a href="https://github.com/winstontys/sgcarpark">ParkSmart SG</a></h3>
       <p><b>Optimise carpark fees across Singapore</b></p>
       <p>A browser app that compares nearby HDB and private carparks, models multi-stop parking plans with up to 3 car moves, and finds the cheapest plan using dynamic programming — handles HDB free parking, evening flat rates, per-entry caps, and tiered tariffs.</p>
       <p>
@@ -72,7 +72,7 @@ fun_fact:    I was paid to play games before
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3>🕵️ <a href="https://github.com/winstontai/memecoindetection">Memecoin Detection</a></h3>
+      <h3>🕵️ <a href="https://github.com/winstontys/memecoindetection">Memecoin Detection</a></h3>
       <p><b>Early suspicious wallet tracking</b></p>
       <p>On-chain analytics tool that flags suspicious wallet activity around memecoin launches — built to catch snipers, insiders, and rug-pull patterns before retail gets hit.</p>
       <p>
@@ -84,7 +84,7 @@ fun_fact:    I was paid to play games before
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🛡️ <a href="https://github.com/winstontai/gapguard">Gap Guard</a></h3>
+      <h3>🛡️ <a href="https://github.com/winstontys/gapguard">Gap Guard</a></h3>
       <p><b>Overnight & weekend gap-risk hedging for real stock portfolios on Solana</b></p>
       <p>Tracks tokenized xStocks trading 24/7 while the NYSE is closed, alerts when they drift from the last close, and hedges with real on-chain Kamino shorts sold via Jupiter. Backtested on 248 close→open windows: called the opening direction 81% of the time. Runs as a local dashboard and Telegram bot, verified end to end on a mainnet fork. Built for the Stocklana hackathon.</p>
       <p>
@@ -111,16 +111,16 @@ fun_fact:    I was paid to play games before
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=winstontai&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=winstontai&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=winstontys&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=winstontys&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=winstontai&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=winstontys&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=winstontai&theme=tokyonight&no-frame=true&column=7&margin-w=10" alt="trophies" />
+  <img src="https://github-profile-trophy.vercel.app/?username=winstontys&theme=tokyonight&no-frame=true&column=7&margin-w=10" alt="trophies" />
 </p>
 
 ---
@@ -137,7 +137,7 @@ fun_fact:    I was paid to play games before
 ### 📫 Connect with me
 
 <p align="center">
-  <a href="https://github.com/winstontai">
+  <a href="https://github.com/winstontys">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
   <!-- Replace the # below with your actual links when ready -->
