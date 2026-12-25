@@ -84,9 +84,9 @@ fun_fact:    I was paid to play games before
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🛡️ <a href="https://github.com/winstontys/gapguard">Gap Guard</a></h3>
+      <h3>🛡️ <a href="https://github.com/winstontys/gapguard">Afterbell</a></h3>
       <p><b>Overnight & weekend gap-risk hedging for real stock portfolios on Solana</b></p>
-      <p>Tracks tokenized xStocks trading 24/7 while the NYSE is closed, alerts when they drift from the last close, and hedges with real on-chain Kamino shorts sold via Jupiter. Backtested on 248 close→open windows: called the opening direction 81% of the time. Runs as a local dashboard and Telegram bot, verified end to end on a mainnet fork. Built for the Stocklana hackathon.</p>
+      <p>Tracks tokenized xStocks trading 24/7 while the NYSE is closed, alerts when they drift from the last close, and simulates hedges using Kamino shorts sold via Jupiter. Backtested on 252 close→open windows: called the opening direction 80% of the time. Runs as a local dashboard and Telegram bot, with the real hedge path tested on a mainnet fork using fake funds. Built for the Stocklana hackathon.</p>
       <p>
         <img src="https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
         <img src="https://img.shields.io/badge/-Solana-9945FF?style=flat-square&logo=solana&logoColor=white" />
